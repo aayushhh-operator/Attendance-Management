@@ -1,0 +1,32 @@
+package com.attendance.domain;
+
+public class Student {
+    private final String id;
+    private String name;
+    private String classGroupId;
+    private String username;
+    private String password;
+
+    public Student(String id, String name, String classGroupId, String username, String password) {
+        this.id = id;
+        this.name = name;
+        this.classGroupId = classGroupId;
+        this.username = username;
+        this.password = password;
+    }
+
+    public String getId() { return id; }
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
+    public String getClassGroupId() { return classGroupId; }
+    public void setClassGroupId(String classGroupId) { this.classGroupId = classGroupId; }
+    public String getUsername() { return username; }
+    public void setUsername(String username) { this.username = username; }
+    public String getPassword() { return password; }
+    public void setPassword(String password) { this.password = password; }
+
+    @Override
+    public String toString() { return name; }
+}
+
+
